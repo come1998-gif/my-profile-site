@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박성완 - 기획자</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #fce7f3 0%, #fed7aa 25%, #fca5a5 50%, #bfdbfe 100%);
+        }
+
+        .gradient-bg-light {
+            background: linear-gradient(135deg, #fdf2f8 0%, #fef3c7 25%, #fed7aa 50%, #dbeafe 100%);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-colors duration-300 bg-transparent">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-rose-500 hover:text-rose-600 transition">
+                박성완
+            </a>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8">
+                <a href="#about" class="text-gray-700 hover:text-rose-500 transition font-medium">소개</a>
+                <a href="#skills" class="text-gray-700 hover:text-rose-500 transition font-medium">기술</a>
+                <a href="#projects" class="text-gray-700 hover:text-rose-500 transition font-medium">포트폴리오</a>
+                <a href="#contact" class="text-gray-700 hover:text-rose-500 transition font-medium">연락처</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobileMenuBtn" class="md:hidden text-rose-500 hover:text-rose-600 transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-t border-rose-100">
+            <div class="max-w-5xl mx-auto px-6 py-4 space-y-4">
+                <a href="#about" class="block text-gray-700 hover:text-rose-500 transition py-2 font-medium">소개</a>
+                <a href="#skills" class="block text-gray-700 hover:text-rose-500 transition py-2 font-medium">기술</a>
+                <a href="#projects" class="block text-gray-700 hover:text-rose-500 transition py-2 font-medium">포트폴리오</a>
+                <a href="#contact" class="block text-gray-700 hover:text-rose-500 transition py-2 font-medium">연락처</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen gradient-bg flex items-center justify-center pt-20 px-6">
+        <div class="text-center fade-in-up">
+            <h1 class="text-6xl md:text-7xl font-extrabold mb-4 text-gray-900">
+                박성완
+            </h1>
+            <p class="text-2xl md:text-3xl text-rose-500 mb-8 font-bold">
+                기획자
+            </p>
+            <p class="text-lg text-gray-700 mb-12 max-w-2xl mx-auto leading-relaxed">
+                전략적 사고와 창의적 문제 해결로 가치 있는 제품을 만듭니다.
+            </p>
+            <a href="#contact" class="inline-block bg-rose-400 hover:bg-rose-500 text-white px-10 py-4 rounded-full font-bold transition transform hover:scale-105 text-lg shadow-lg">
+                연락하기
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="min-h-screen gradient-bg-light flex items-center justify-center py-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Avatar -->
+                <div class="flex justify-center fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="w-40 h-40 md:w-48 md:h-48 bg-gradient-to-br from-rose-300 to-amber-300 rounded-3xl flex items-center justify-center shadow-2xl">
+                        <span class="text-7xl md:text-8xl font-extrabold text-white">박</span>
+                    </div>
+                </div>
+
+                <!-- Text Content -->
+                <div class="fade-in-up" style="animation-delay: 0.2s;">
+                    <h2 class="text-4xl font-bold mb-6 text-gray-900">안녕하세요</h2>
+                    <div class="space-y-4 text-gray-700 leading-relaxed text-base">
+                        <p>저는 박성완이며, 혁신적인 제품과 서비스를 기획하는 데 열정을 가지고 있습니다.</p>
+                        <p>사용자 중심의 사고와 데이터 기반의 의사결정으로 비즈니스 가치를 창출합니다.</p>
+                        <p>디지털 트렌드를 선도하는 전략적 기획을 통해 팀과 조직의 목표를 달성합니다.</p>
+                        <p>복잡한 문제를 단순하고 우아한 솔루션으로 해결하는 것을 즐깁니다.</p>
+                        <p>협업과 소통을 기반으로 함께 성장하는 조직 문화를 만들어갑니다.</p>
+                        <p>지속적인 학습과 개선으로 개인과 팀의 역량을 강화합니다.</p>
+                        <p>사용자 경험과 비즈니스 성과 모두를 고려한 균형잡힌 기획을 추구합니다.</p>
+                        <p>새로운 도전과 가능성을 항상 열린 마음으로 맞이합니다.</p>
+                        <p>명확한 비전과 실행력으로 아이디어를 현실로 만들어갑니다.</p>
+                        <p>함께라면 더 큰 가치를 만들 수 있다고 믿습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold mb-16 text-center text-gray-900 fade-in-up">기술 스택</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Word -->
+                <div class="bg-gradient-to-br from-pink-100 to-rose-100 rounded-2xl p-8 text-center hover:shadow-lg transition fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="text-6xl mb-4">📄</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Word</h3>
+                    <p class="text-gray-700 text-sm">문서 작성 및 기획안 작성</p>
+                </div>
+
+                <!-- Excel -->
+                <div class="bg-gradient-to-br from-amber-100 to-orange-100 rounded-2xl p-8 text-center hover:shadow-lg transition fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="text-6xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Excel</h3>
+                    <p class="text-gray-700 text-sm">데이터 분석 및 리포팅</p>
+                </div>
+
+                <!-- PowerPoint -->
+                <div class="bg-gradient-to-br from-blue-100 to-cyan-100 rounded-2xl p-8 text-center hover:shadow-lg transition fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="text-6xl mb-4">🎨</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">PowerPoint</h3>
+                    <p class="text-gray-700 text-sm">프레젠테이션 및 시각화</p>
+                </div>
+
+                <!-- Outlook -->
+                <div class="bg-gradient-to-br from-purple-100 to-pink-100 rounded-2xl p-8 text-center hover:shadow-lg transition fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="text-6xl mb-4">✉️</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Outlook</h3>
+                    <p class="text-gray-700 text-sm">커뮤니케이션 및 일정 관리</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-6 gradient-bg-light">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold mb-16 text-center text-gray-900 fade-in-up">포트폴리오</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="h-48 bg-gradient-to-br from-blue-300 to-cyan-400 flex items-center justify-center">
+                        <span class="text-6xl">🚀</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">프로젝트 1</h3>
+                        <p class="text-gray-700 mb-4">혁신적인 제품 기획 및 실행</p>
+                        <p class="text-rose-500 text-sm font-bold hover:text-rose-600 cursor-pointer">자세히 보기 →</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="h-48 bg-gradient-to-br from-purple-300 to-pink-400 flex items-center justify-center">
+                        <span class="text-6xl">💡</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">프로젝트 2</h3>
+                        <p class="text-gray-700 mb-4">전략적 비즈니스 개발</p>
+                        <p class="text-rose-500 text-sm font-bold hover:text-rose-600 cursor-pointer">자세히 보기 →</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="h-48 bg-gradient-to-br from-amber-300 to-orange-400 flex items-center justify-center">
+                        <span class="text-6xl">🎯</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">프로젝트 3</h3>
+                        <p class="text-gray-700 mb-4">사용자 경험 중심 설계</p>
+                        <p class="text-rose-500 text-sm font-bold hover:text-rose-600 cursor-pointer">자세히 보기 →</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 gradient-bg">
+        <div class="max-w-3xl mx-auto text-center fade-in-up">
+            <h2 class="text-4xl font-bold mb-8 text-gray-900">함께 일하기</h2>
+            <p class="text-xl text-gray-800 mb-16">
+                새로운 기회와 프로젝트에 항상 열려 있습니다. <br>언제든 연락주세요.
+            </p>
+            <a href="mailto:come1998@gmail.com" class="inline-block bg-white text-rose-500 border-2 border-rose-500 hover:bg-rose-500 hover:text-white px-12 py-4 rounded-full font-bold text-lg transition transform hover:scale-105 shadow-lg">
+                come1998@gmail.com
+            </a>
+            <p class="text-gray-800 mt-8 font-medium">
+                이메일을 통해 가장 빠르게 연락할 수 있습니다.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 text-center text-gray-600 border-t border-rose-100 bg-white">
+        <p>&copy; 2026 박성완. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when link clicked
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Navbar background on scroll
+        const navbar = document.getElementById('navbar');
+        const heroSection = document.getElementById('home');
+
+        window.addEventListener('scroll', () => {
+            const heroRect = heroSection.getBoundingClientRect();
+            if (heroRect.bottom < 0) {
+                navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md');
+            } else {
+                navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md');
+            }
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade in elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
